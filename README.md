@@ -25,9 +25,9 @@
 
 ### Interpreting User Needs & User Stories
 
-Interpreting user needs starts with actually listening to the people who will use the product — not just cataloging a list of features. Working through the SNHU Travel project in CS 250, I learned that user stories are one of the most practical tools for doing this well.
+Interpreting user needs starts with actually listening to the people who will use the product, not just cataloging a list of features. Working through the SNHU Travel project in CS 250, I learned that user stories are one of the most practical tools for doing this well.
 
-The `As a <role>, I want <something>, so that <benefit>` format forces you to connect a requirement to a specific person and a specific reason. That **"so that" clause** matters more than it looks — it tells the developer the *business value* behind the feature, not just the mechanics of it.
+The `As a <role>, I want <something>, so that <benefit>` format forces you to connect a requirement to a specific person and a specific reason. That **"so that" clause** matters more than it looks. It tells the developer the *business value* behind the feature, not just the mechanics of it.
 
 When Christy pivoted the project toward wellness travel mid-sprint, the user stories we had already built made it easier to identify which pieces of work still applied and which needed to change. Instead of scrapping a requirements document, we adjusted backlog items and kept moving.
 
