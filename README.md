@@ -17,8 +17,6 @@
 
 ---
 
-## Reflection
-
 ### Interpreting User Needs & User Stories
 
 Interpreting user needs starts with actually listening to the people who will use the product, not just cataloging a list of features. Working through the SNHU Travel project in CS 250, I learned that user stories are one of the most practical tools for doing this well.
@@ -54,7 +52,3 @@ Playing the Scrum Master, Product Owner, tester, and developer roles across this
 - **Developers** — have to be honest about what they can actually deliver in a sprint
 
 The team members who make things run smoothly are not necessarily the ones with the flashiest output. They are the ones who **communicate problems early**, stay accountable to their commitments, and help others get unblocked.
-
----
-
-<div align="center">
