@@ -3,10 +3,6 @@
 # CS 250 : Software Development Lifecycle
 ### Portfolio Reflection
 
-![SDLC](https://img.shields.io/badge/Course-CS%20250-4A90D9?style=for-the-badge)
-![Methodology](https://img.shields.io/badge/Methodology-Agile%20%7C%20Scrum-27AE60?style=for-the-badge)
-![School](https://img.shields.io/badge/SNHU-Computer%20Science-E74C3C?style=for-the-badge)
-
 </div>
 
 ---
@@ -62,7 +58,3 @@ The team members who make things run smoothly are not necessarily the ones with 
 ---
 
 <div align="center">
-
-*Alex Staples · SNHU Computer Science · CS 250 SDLC*
-
-</div>
